@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rome | Italy | Mark Sinclair Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../styles.css" />
+
+<style id="lightbox-nav-fix">
+  .lightbox {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(8, 9, 11, 0.96) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    z-index: 9999 !important;
+  }
+  .lightbox.active {
+    display: flex !important;
+  }
+  .lightbox-prev, .lightbox-next {
+    position: fixed !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 56px !important;
+    height: 56px !important;
+    background: rgba(20, 22, 28, 0.75) !important;
+    color: #f0f2f5 !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 50% !important;
+    font-size: 2rem !important;
+    font-weight: 300 !important;
+    line-height: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    user-select: none !important;
+    transition: all 0.25s ease !important;
+    z-index: 10001 !important;
+    padding: 0 !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+  }
+  .lightbox-prev:hover, .lightbox-next:hover {
+    background: rgba(212, 163, 115, 0.9) !important;
+    color: #0d0e11 !important;
+    border-color: transparent !important;
+    transform: translateY(-50%) scale(1.08) !important;
+  }
+  .lightbox-prev {
+    left: 2rem !important;
+    right: auto !important;
+  }
+  .lightbox-next {
+    right: 2rem !important;
+    left: auto !important;
+  }
+  .lightbox-close {
+    position: fixed !important;
+    top: 2rem !important;
+    right: 2rem !important;
+    font-size: 2.2rem !important;
+    background: none !important;
+    border: none !important;
+    color: #8b92a1 !important;
+    cursor: pointer !important;
+    z-index: 10002 !important;
+    transition: color 0.2s ease !important;
+  }
+  .lightbox-close:hover {
+    color: #ffffff !important;
+  }
+  .lightbox-counter {
+    font-size: 0.85rem !important;
+    color: #d4a373 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    margin-top: 0.5rem !important;
+    font-weight: 500 !important;
+  }
+  @media (max-width: 768px) {
+    .lightbox-prev, .lightbox-next {
+      width: 44px !important;
+      height: 44px !important;
+      font-size: 1.5rem !important;
+    }
+    .lightbox-prev { left: 0.75rem !important; }
+    .lightbox-next { right: 0.75rem !important; }
+    .lightbox-close { top: 1rem !important; right: 1rem !important; }
+  }
+</style>
+
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="../../../index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <nav>
+        <ul>
+          <li><a href="../../../photo-blog/index.html">Photo Blog</a></li>
+          <li><a href="../../../my-coast-blog/index.html">My Coast Blog</a></li>
+          <li>
+            <a href="../../../galleries/central-coast/index.html">Central Coast ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/central-coast/chittaway-bay.html">Chittaway Bay</a></li>
+              <li><a href="../../../galleries/central-coast/copacabana.html">Copacabana</a></li>
+              <li><a href="../../../galleries/central-coast/girrakool.html">Girrakool</a></li>
+              <li><a href="../../../galleries/central-coast/koolewong.html">Koolewong</a></li>
+              <li><a href="../../../galleries/central-coast/morisset.html">Morisset Abandoned Hospital</a></li>
+              <li><a href="../../../galleries/central-coast/mt-wondabyne.html">Mt Wondabyne</a></li>
+              <li><a href="../../../galleries/central-coast/pink-caves.html">Pink Caves</a></li>
+              <li><a href="../../../galleries/central-coast/soldiers-beach.html">Soldiers Beach</a></li>
+              <li><a href="../../../galleries/central-coast/somersby-falls.html">Somersby Falls</a></li>
+              <li><a href="../../../galleries/central-coast/tascott.html">Tascott</a></li>
+              <li><a href="../../../galleries/central-coast/toowoon-bay.html">Toowoon Bay</a></li>
+              <li><a href="../../../galleries/central-coast/woy-woy.html">Woy Woy</a></li>
+              <li><a href="../../../galleries/central-coast/yarramalong.html">Yarramalong</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../../../galleries/travel/index.html">Travel ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/travel/england.html">England</a></li>
+              <li><a href="../../../galleries/travel/fiji.html">Fiji</a></li>
+              <li><a href="../../../galleries/travel/france.html">France</a></li>
+              <li><a href="../../../galleries/travel/italy/index.html">Italy</a></li>
+              <li><a href="../../../galleries/travel/singapore.html">Singapore</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../../../galleries/urban/index.html">Urban ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/urban/london.html">London</a></li>
+              <li><a href="../../../galleries/urban/melbourne.html">Melbourne</a></li>
+              <li><a href="../../../galleries/urban/sydney.html">Sydney</a></li>
+              <li><a href="../../../galleries/urban/paris.html">Paris</a></li>
+              <li><a href="../../../galleries/urban/street-art.html">Street Art</a></li>
+            </ul>
+          </li>
+          <li><a href="../../../galleries/architecture.html">Architecture</a></li>
+          <li>
+            <a href="#">Natural World ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/natural-world/flowers.html">Flowers</a></li>
+              <li><a href="../../../galleries/natural-world/birds.html">Birds</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Night ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/night/astro.html">Astro</a></li>
+              <li><a href="../../../galleries/night/urban.html">Urban</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/events/brickman-lego.html">Brickman Lego</a></li>
+              <li><a href="../../../galleries/events/cars-coffee.html">Central Coast Cars & Coffee</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Sport ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/sport/central-coast-mariners.html">Central Coast Mariners</a></li>
+            </ul>
+          </li>
+          <li><a href="../../../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <a href="index.html" class="breadcrumbs">&larr; Return to Italy Hub</a>
+    <h1>Rome</h1>
+    <p>Ancient ruins, grand piazzas, and the layered history of the Eternal City.</p>
+  </section>
+
+  <main class="gallery-container">
+    <div class="gallery-grid">
+
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05122.jpg', 'Spanish Steps', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05122.jpg" alt="Spanish Steps" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Spanish Steps</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05152.jpg', 'Trevi Fountain at Dusk', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05152.jpg" alt="Trevi Fountain at Dusk" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Trevi Fountain at Dusk</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05162.jpg', 'La Rinascente by Night', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05162.jpg" alt="La Rinascente by Night" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>La Rinascente by Night</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05167.jpg', 'Pinecone Courtyard, Vatican', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05167.jpg" alt="Pinecone Courtyard, Vatican" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Pinecone Courtyard, Vatican</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05171.jpg', 'Sphere Within a Sphere', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05171.jpg" alt="Sphere Within a Sphere" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Sphere Within a Sphere</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05174.jpg', 'Statue of Tiberius', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05174.jpg" alt="Statue of Tiberius" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Statue of Tiberius</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05184.jpg', 'Braccio Nuovo, Vatican', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05184.jpg" alt="Braccio Nuovo, Vatican" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Braccio Nuovo, Vatican</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05204.jpg', 'Sala Rotonda Dome', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05204.jpg" alt="Sala Rotonda Dome" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Sala Rotonda Dome</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05248.jpg', 'Hall of Constantine', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05248.jpg" alt="Hall of Constantine" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Hall of Constantine</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05250.jpg', 'Battle of the Milvian Bridge', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05250.jpg" alt="Battle of the Milvian Bridge" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Battle of the Milvian Bridge</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05257.jpg', 'Winged Angel Relief, Vatican Museums', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05257.jpg" alt="Winged Angel Relief, Vatican Museums" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Winged Angel Relief, Vatican Museums</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05277.jpg', 'Vatican Gardens & St Peter’s Dome', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05277.jpg" alt="Vatican Gardens & St Peter’s Dome" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Vatican Gardens & St Peter’s Dome</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05279.jpg', 'Bramante Staircase (Looking Down)', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05279.jpg" alt="Bramante Staircase (Looking Down)" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Bramante Staircase (Looking Down)</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05280.jpg', 'Bramante Staircase (Looking Up)', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05280.jpg" alt="Bramante Staircase (Looking Up)" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Bramante Staircase (Looking Up)</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05282.jpg', 'Roman Forum', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05282.jpg" alt="Roman Forum" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Roman Forum</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05293.jpg', 'Altar of the Fatherland Through the Pines', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05293.jpg" alt="Altar of the Fatherland Through the Pines" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Altar of the Fatherland Through the Pines</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05297.jpg', 'Theatre of Marcellus & Temple of Apollo', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05297.jpg" alt="Theatre of Marcellus & Temple of Apollo" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Theatre of Marcellus & Temple of Apollo</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05301.jpg', 'Temple of Hercules Victor', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05301.jpg" alt="Temple of Hercules Victor" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Temple of Hercules Victor</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05334.jpg', 'Piazza della Bocca della Verità', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05334.jpg" alt="Piazza della Bocca della Verità" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Piazza della Bocca della Verità</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05345.jpg', 'Smart Cars on Roman Cobblestones', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05345.jpg" alt="Smart Cars on Roman Cobblestones" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Smart Cars on Roman Cobblestones</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05350.jpg', 'Archway & Guitarist, Monti', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05350.jpg" alt="Archway & Guitarist, Monti" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Archway & Guitarist, Monti</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05353.jpg', 'Via Cavour & Torre dei Borgia', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05353.jpg" alt="Via Cavour & Torre dei Borgia" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Via Cavour & Torre dei Borgia</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05355.jpg', 'Colosseum Exterior', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05355.jpg" alt="Colosseum Exterior" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Exterior</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05365.jpg', 'Oppian Hill Palazzo & Pine', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05365.jpg" alt="Oppian Hill Palazzo & Pine" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Oppian Hill Palazzo & Pine</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05378.jpg', 'Inside the Colosseum', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05378.jpg" alt="Inside the Colosseum" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Inside the Colosseum</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05383.jpg', 'Colosseum Inner Wall & Tiers', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05383.jpg" alt="Colosseum Inner Wall & Tiers" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Inner Wall & Tiers</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05389.jpg', 'Colosseum Hypogeum', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05389.jpg" alt="Colosseum Hypogeum" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Hypogeum</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05395.jpg', 'Hypogeum Corridors', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05395.jpg" alt="Hypogeum Corridors" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Hypogeum Corridors</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05413.jpg', 'Colosseum Upper Arches', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05413.jpg" alt="Colosseum Upper Arches" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Upper Arches</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05427.jpg', 'Colosseum Interior & Hypogeum', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05427.jpg" alt="Colosseum Interior & Hypogeum" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Interior & Hypogeum</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05445.jpg', 'Colosseum Seating Tiers', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05445.jpg" alt="Colosseum Seating Tiers" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Seating Tiers</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05455.jpg', 'Colosseum Hypogeum Detail', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05455.jpg" alt="Colosseum Hypogeum Detail" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Hypogeum Detail</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05474.jpg', 'Temple of Venus and Roma', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05474.jpg" alt="Temple of Venus and Roma" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Temple of Venus and Roma</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05477.jpg', 'Colosseum Travertine Facade', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05477.jpg" alt="Colosseum Travertine Facade" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Travertine Facade</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05495.jpg', 'Statue of Trajan & Trajan’s Market', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05495.jpg" alt="Statue of Trajan & Trajan’s Market" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Statue of Trajan & Trajan’s Market</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05504.jpg', 'Trajan’s Market by Night', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05504.jpg" alt="Trajan’s Market by Night" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Trajan’s Market by Night</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05509.jpg', 'Trajan’s Market & Torre delle Milizie', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05509.jpg" alt="Trajan’s Market & Torre delle Milizie" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Trajan’s Market & Torre delle Milizie</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05510.jpg', 'Trajan’s Column at Blue Hour', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05510.jpg" alt="Trajan’s Column at Blue Hour" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Trajan’s Column at Blue Hour</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05522.jpg', 'Altar of the Fatherland at Blue Hour', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05522.jpg" alt="Altar of the Fatherland at Blue Hour" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Altar of the Fatherland at Blue Hour</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05526.jpg', 'Piazza Venezia at Blue Hour', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05526.jpg" alt="Piazza Venezia at Blue Hour" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Piazza Venezia at Blue Hour</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05538.jpg', 'Palazzo delle Assicurazioni Generali', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05538.jpg" alt="Palazzo delle Assicurazioni Generali" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Palazzo delle Assicurazioni Generali</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05543.jpg', 'Horse Carriage, Piazza Venezia', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05543.jpg" alt="Horse Carriage, Piazza Venezia" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Horse Carriage, Piazza Venezia</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05560.jpg', 'Scooters by the Imperial Fora', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05560.jpg" alt="Scooters by the Imperial Fora" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Scooters by the Imperial Fora</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05566.jpg', 'Evening Stroll by the Forum', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05566.jpg" alt="Evening Stroll by the Forum" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Evening Stroll by the Forum</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05568.jpg', 'The Orange Boy, Street Musician', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05568.jpg" alt="The Orange Boy, Street Musician" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>The Orange Boy, Street Musician</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05569-Edit.jpg', 'Colosseum at Night', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05569-Edit.jpg" alt="Colosseum at Night" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum at Night</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/italy/rome/DSC05584-Edit.jpg', 'Colosseum Arches at Night', 'Rome')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/italy/rome/DSC05584-Edit.jpg" alt="Colosseum Arches at Night" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colosseum Arches at Night</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Rome</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      </div>
+  </main>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <button class="lightbox-prev" onclick="changeLightboxImage(-1, event)" aria-label="Previous photo">&#10094;</button>
+    <button class="lightbox-next" onclick="changeLightboxImage(1, event)" aria-label="Next photo">&#10095;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Full preview" />
+      <div class="lightbox-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxSub"></p>
+        <div id="lightboxCounter" class="lightbox-counter"></div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+  </footer>
+
+    <script>
+    let currentGalleryItems = [];
+    let currentImageIndex = 0;
+
+    function initGalleryItems() {
+      currentGalleryItems = [];
+      const cards = document.querySelectorAll('.gallery-grid .photo-card');
+      cards.forEach((card, idx) => {
+        const img = card.querySelector('img');
+        if (!img) return;
+        const src = card.getAttribute('data-full') || img.getAttribute('src') || '';
+        const titleEl = card.querySelector('.photo-meta h3');
+        const subEl = card.querySelector('.photo-meta p') || card.querySelector('.photo-meta .photo-gear') || card.querySelector('.photo-meta span');
+        const title = titleEl ? titleEl.textContent.strip ? titleEl.textContent.strip() : titleEl.textContent.trim() : '';
+        const sub = subEl ? subEl.textContent.trim() : '';
+
+        currentGalleryItems.push({ src, title, sub });
+
+        card.setAttribute('data-index', idx);
+        card.addEventListener('click', (e) => {
+          e.preventDefault();
+          openLightboxIndex(idx);
+        });
+      });
+    }
+
+    function openLightboxIndex(idx) {
+      if (!currentGalleryItems.length) initGalleryItems();
+      if (!currentGalleryItems.length) return;
+
+      if (idx < 0) idx = currentGalleryItems.length - 1;
+      if (idx >= currentGalleryItems.length) idx = 0;
+
+      currentImageIndex = idx;
+      const item = currentGalleryItems[currentImageIndex];
+
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxSub = document.getElementById('lightboxSub');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+
+      if (lightboxImg) lightboxImg.src = item.src;
+      if (lightboxTitle) lightboxTitle.textContent = item.title;
+      if (lightboxSub) lightboxSub.textContent = item.sub;
+      if (lightboxCounter) lightboxCounter.textContent = `${currentImageIndex + 1} / ${currentGalleryItems.length}`;
+
+      if (lightbox) {
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function changeLightboxImage(direction, e) {
+      if (e) e.stopPropagation();
+      openLightboxIndex(currentImageIndex + direction);
+    }
+
+    // Retain compatibility with existing onclick attributes
+    function openLightbox(src, title, sub) {
+      if (!currentGalleryItems.length) initGalleryItems();
+      const cleanTarget = src.split('?')[0].split('/').pop();
+      const matchIdx = currentGalleryItems.findIndex(item => item.src.split('?')[0].split('/').pop() === cleanTarget);
+      if (matchIdx !== -1) {
+        openLightboxIndex(matchIdx);
+      } else {
+        openLightboxIndex(0);
+      }
+    }
+
+    function closeLightbox(e) {
+      if (!e || e.target === document.getElementById('lightbox') || (e.target && e.target.classList.contains('lightbox-close'))) {
+        const lightbox = document.getElementById('lightbox');
+        if (lightbox) lightbox.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // Keyboard controls: Left/Right arrows and Escape
+    document.addEventListener('keydown', (e) => {
+      const lightbox = document.getElementById('lightbox');
+      if (!lightbox || !lightbox.classList.contains('active')) return;
+
+      if (e.key === 'ArrowLeft') {
+        changeLightboxImage(-1);
+      } else if (e.key === 'ArrowRight') {
+        changeLightboxImage(1);
+      } else if (e.key === 'Escape') {
+        closeLightbox();
+      }
+    });
+
+    // Touch swipe support for mobile/tablets
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    document.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    document.addEventListener('touchend', (e) => {
+      const lightbox = document.getElementById('lightbox');
+      if (!lightbox || !lightbox.classList.contains('active')) return;
+      touchEndX = e.changedTouches[0].screenX;
+      if (touchEndX < touchStartX - 50) {
+        changeLightboxImage(1); // Swipe left -> Next
+      }
+      if (touchEndX > touchStartX + 50) {
+        changeLightboxImage(-1); // Swipe right -> Previous
+      }
+    }, { passive: true });
+
+    document.addEventListener('DOMContentLoaded', initGalleryItems);
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      initGalleryItems();
+    }
+  </script>
+</body>
+</html>
