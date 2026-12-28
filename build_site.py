@@ -143,12 +143,7 @@ def get_nav(rel_root):
             <ul class="dropdown-menu">
               <li><a href="{rel_root}galleries/events/brickman-lego.html">Brickman Lego</a></li>
               <li><a href="{rel_root}galleries/events/cars-coffee.html">Central Coast Cars & Coffee</a></li>
-            </ul>
-          </li>
-          <li>
-            <a href="#">Sport ▾</a>
-            <ul class="dropdown-menu">
-              <li><a href="{rel_root}galleries/sport/central-coast-mariners.html">Central Coast Mariners</a></li>
+              <li><a href="{rel_root}galleries/events/central-coast-mariners.html">Central Coast Mariners</a></li>
             </ul>
           </li>
           <li><a href="{rel_root}about.html">About</a></li>
