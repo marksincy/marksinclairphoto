@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melbourne | Mark Sinclair Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../styles.css" />
+
+<style id="lightbox-nav-fix">
+  .lightbox {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(8, 9, 11, 0.96) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    z-index: 9999 !important;
+  }
+  .lightbox.active {
+    display: flex !important;
+  }
+  .lightbox-prev, .lightbox-next {
+    position: fixed !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 56px !important;
+    height: 56px !important;
+    background: rgba(20, 22, 28, 0.75) !important;
+    color: #f0f2f5 !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 50% !important;
+    font-size: 2rem !important;
+    font-weight: 300 !important;
+    line-height: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    user-select: none !important;
+    transition: all 0.25s ease !important;
+    z-index: 10001 !important;
+    padding: 0 !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+  }
+  .lightbox-prev:hover, .lightbox-next:hover {
+    background: rgba(212, 163, 115, 0.9) !important;
+    color: #0d0e11 !important;
+    border-color: transparent !important;
+    transform: translateY(-50%) scale(1.08) !important;
+  }
+  .lightbox-prev {
+    left: 2rem !important;
+    right: auto !important;
+  }
+  .lightbox-next {
+    right: 2rem !important;
+    left: auto !important;
+  }
+  .lightbox-close {
+    position: fixed !important;
+    top: 2rem !important;
+    right: 2rem !important;
+    font-size: 2.2rem !important;
+    background: none !important;
+    border: none !important;
+    color: #8b92a1 !important;
+    cursor: pointer !important;
+    z-index: 10002 !important;
+    transition: color 0.2s ease !important;
+  }
+  .lightbox-close:hover {
+    color: #ffffff !important;
+  }
+  .lightbox-counter {
+    font-size: 0.85rem !important;
+    color: #d4a373 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    margin-top: 0.5rem !important;
+    font-weight: 500 !important;
+  }
+  @media (max-width: 768px) {
+    .lightbox-prev, .lightbox-next {
+      width: 44px !important;
+      height: 44px !important;
+      font-size: 1.5rem !important;
+    }
+    .lightbox-prev { left: 0.75rem !important; }
+    .lightbox-next { right: 0.75rem !important; }
+    .lightbox-close { top: 1rem !important; right: 1rem !important; }
+  }
+</style>
+
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="../../../index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <nav>
+        <ul>
+          <li><a href="../../../photo-blog/index.html">Photo Blog</a></li>
+          <li><a href="../../../my-coast-blog/index.html">My Coast Blog</a></li>
+          <li>
+            <a href="../../../galleries/central-coast/index.html">Central Coast ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/central-coast/chittaway-bay.html">Chittaway Bay</a></li>
+              <li><a href="../../../galleries/central-coast/copacabana.html">Copacabana</a></li>
+              <li><a href="../../../galleries/central-coast/girrakool.html">Girrakool</a></li>
+              <li><a href="../../../galleries/central-coast/koolewong.html">Koolewong</a></li>
+              <li><a href="../../../galleries/central-coast/morisset.html">Morisset Abandoned Hospital</a></li>
+              <li><a href="../../../galleries/central-coast/mt-wondabyne.html">Mt Wondabyne</a></li>
+              <li><a href="../../../galleries/central-coast/pink-caves.html">Pink Caves</a></li>
+              <li><a href="../../../galleries/central-coast/soldiers-beach.html">Soldiers Beach</a></li>
+              <li><a href="../../../galleries/central-coast/somersby-falls.html">Somersby Falls</a></li>
+              <li><a href="../../../galleries/central-coast/tascott.html">Tascott</a></li>
+              <li><a href="../../../galleries/central-coast/toowoon-bay.html">Toowoon Bay</a></li>
+              <li><a href="../../../galleries/central-coast/woy-woy.html">Woy Woy</a></li>
+              <li><a href="../../../galleries/central-coast/yarramalong.html">Yarramalong</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../../../galleries/travel/index.html">Travel ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/travel/australia/index.html">Australia</a></li>
+              <li><a href="../../../galleries/travel/england.html">England</a></li>
+              <li><a href="../../../galleries/travel/fiji.html">Fiji</a></li>
+              <li><a href="../../../galleries/travel/france.html">France</a></li>
+              <li><a href="../../../galleries/travel/italy/index.html">Italy</a></li>
+              <li><a href="../../../galleries/travel/singapore.html">Singapore</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="../../../galleries/urban/index.html">Urban ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/urban/london.html">London</a></li>
+            </ul>
+          </li>
+          <li><a href="../../../galleries/architecture.html">Architecture</a></li>
+          <li>
+            <a href="#">Natural World ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/natural-world/flowers.html">Flowers</a></li>
+              <li><a href="../../../galleries/natural-world/birds.html">Birds</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Night ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/night/astro.html">Astro</a></li>
+              <li><a href="../../../galleries/night/urban.html">Urban</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Events ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/events/brickman-lego.html">Brickman Lego</a></li>
+              <li><a href="../../../galleries/events/cars-coffee.html">Central Coast Cars & Coffee</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Sport ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../../galleries/sport/central-coast-mariners.html">Central Coast Mariners</a></li>
+            </ul>
+          </li>
+          <li><a href="../../../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <a href="index.html" class="breadcrumbs">&larr; Return to Australia Hub</a>
+    <h1>Melbourne</h1>
+    <p>Laneway textures, tramlines, and shifting light.</p>
+  </section>
+
+  <main class="gallery-container">
+    <div class="gallery-grid">
+      
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06582.jpg', 'Tram on a Melbourne Street', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06582.jpg" alt="Tram on a Melbourne Street" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Tram on a Melbourne Street</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06583.jpg', 'Butcher Window Display', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06583.jpg" alt="Butcher Window Display" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Butcher Window Display</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06591.jpg', 'Crowd at Federation Square', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06591.jpg" alt="Crowd at Federation Square" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Crowd at Federation Square</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06593.jpg', 'Gathering at Federation Square', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06593.jpg" alt="Gathering at Federation Square" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Gathering at Federation Square</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06601.jpg', 'Beneath a Red Bridge on the Yarra', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06601.jpg" alt="Beneath a Red Bridge on the Yarra" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Beneath a Red Bridge on the Yarra</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06605.jpg', 'Southbank Skyline Across the Yarra', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06605.jpg" alt="Southbank Skyline Across the Yarra" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Southbank Skyline Across the Yarra</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06607.jpg', 'Footbridge Shadows', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06607.jpg" alt="Footbridge Shadows" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Footbridge Shadows</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06642.jpg', 'Pigeons by the Yarra', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06642.jpg" alt="Pigeons by the Yarra" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Pigeons by the Yarra</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06654.jpg', 'Seagulls on a Southbank Bench', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06654.jpg" alt="Seagulls on a Southbank Bench" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Seagulls on a Southbank Bench</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06711.jpg', 'Brick Pier Under the Viaduct', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06711.jpg" alt="Brick Pier Under the Viaduct" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Brick Pier Under the Viaduct</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06713.jpg', 'High-Rise Reflection in a Puddle', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06713.jpg" alt="High-Rise Reflection in a Puddle" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>High-Rise Reflection in a Puddle</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06716.jpg', 'Queensbridge Street Archway', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06716.jpg" alt="Queensbridge Street Archway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Queensbridge Street Archway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06745.jpg', 'Skateboarder by the Brick Wall', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06745.jpg" alt="Skateboarder by the Brick Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Skateboarder by the Brick Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06751.jpg', 'Crossing at the Lights', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06751.jpg" alt="Crossing at the Lights" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Crossing at the Lights</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06755.jpg', 'Winter Afternoon Street Crossing', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06755.jpg" alt="Winter Afternoon Street Crossing" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Winter Afternoon Street Crossing</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06759.jpg', 'Bourke Street Tram Line', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06759.jpg" alt="Bourke Street Tram Line" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Bourke Street Tram Line</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06761.jpg', 'Street Saxophonist by the Tram', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06761.jpg" alt="Street Saxophonist by the Tram" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Street Saxophonist by the Tram</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06772.jpg', 'Boutique Shoe Window', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06772.jpg" alt="Boutique Shoe Window" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Boutique Shoe Window</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06809.jpg', 'Corner Protest Banner', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06809.jpg" alt="Corner Protest Banner" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Corner Protest Banner</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06815.jpg', 'Purple Neon Laneway', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06815.jpg" alt="Purple Neon Laneway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Purple Neon Laneway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06819.jpg', 'E-Scooter on a City Street', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06819.jpg" alt="E-Scooter on a City Street" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>E-Scooter on a City Street</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06835.jpg', 'Brick Warehouse Lane at Dusk', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06835.jpg" alt="Brick Warehouse Lane at Dusk" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Brick Warehouse Lane at Dusk</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC06847.jpg', 'Docklands Harbour Skyline', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC06847.jpg" alt="Docklands Harbour Skyline" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Docklands Harbour Skyline</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC07118.jpg', 'Delivery Cyclist at Dusk', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC07118.jpg" alt="Delivery Cyclist at Dusk" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Delivery Cyclist at Dusk</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC07124.jpg', 'Arcade Entry at Twilight', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC07124.jpg" alt="Arcade Entry at Twilight" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Arcade Entry at Twilight</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC07129.jpg', 'Evening Crowd in a CBD Laneway', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC07129.jpg" alt="Evening Crowd in a CBD Laneway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Evening Crowd in a CBD Laneway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC07174.jpg', 'Painted Brick Wall', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC07174.jpg" alt="Painted Brick Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Painted Brick Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/DSC07182.jpg', 'Quiet Tram Stop in the CBD', 'Melbourne')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/DSC07182.jpg" alt="Quiet Tram Stop in the CBD" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Quiet Tram Stop in the CBD</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06574.jpg', 'Crocodile Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06574.jpg" alt="Crocodile Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Crocodile Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06575.jpg', 'Native Bird and Portrait Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06575.jpg" alt="Native Bird and Portrait Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Native Bird and Portrait Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06576.jpg', 'Numbat Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06576.jpg" alt="Numbat Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Numbat Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06768.jpg', 'Corner House Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06768.jpg" alt="Corner House Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Corner House Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06769.jpg', 'Welcome to Collingwood Wall', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06769.jpg" alt="Welcome to Collingwood Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Welcome to Collingwood Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06773.jpg', 'Red Graffiti Wall', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06773.jpg" alt="Red Graffiti Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Red Graffiti Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06777.jpg', 'Yellow Character Alleyway Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06777.jpg" alt="Yellow Character Alleyway Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Yellow Character Alleyway Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06780.jpg', 'Green Portrait Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06780.jpg" alt="Green Portrait Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Green Portrait Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06781.jpg', 'One-Way Alley Murals', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06781.jpg" alt="One-Way Alley Murals" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>One-Way Alley Murals</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06782.jpg', 'King of Gore Cat Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06782.jpg" alt="King of Gore Cat Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>King of Gore Cat Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06783.jpg', 'Pink Brick Wall Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06783.jpg" alt="Pink Brick Wall Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Pink Brick Wall Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06784.jpg', 'Garden Scene Fence Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06784.jpg" alt="Garden Scene Fence Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Garden Scene Fence Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06787.jpg', 'Layered Throw-Ups Beneath Fence', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06787.jpg" alt="Layered Throw-Ups Beneath Fence" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Layered Throw-Ups Beneath Fence</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06791.jpg', 'Rainbow Shopfront Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06791.jpg" alt="Rainbow Shopfront Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Rainbow Shopfront Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06794.jpg', 'Corner Cyclist and Graffiti Wall', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06794.jpg" alt="Corner Cyclist and Graffiti Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Corner Cyclist and Graffiti Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06795.jpg', 'Monochrome Bird and Palm Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06795.jpg" alt="Monochrome Bird and Palm Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Monochrome Bird and Palm Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06796.jpg', 'Tug-of-War Wolf Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06796.jpg" alt="Tug-of-War Wolf Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Tug-of-War Wolf Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06798.jpg', 'Portrait Behind the Fence', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06798.jpg" alt="Portrait Behind the Fence" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Portrait Behind the Fence</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06802.jpg', 'Black-and-White Faces Corner Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06802.jpg" alt="Black-and-White Faces Corner Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Black-and-White Faces Corner Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06803.jpg', 'Monochrome Portrait Building', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06803.jpg" alt="Monochrome Portrait Building" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Monochrome Portrait Building</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06804.jpg', 'Three Portraits at the Work Site', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06804.jpg" alt="Three Portraits at the Work Site" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Three Portraits at the Work Site</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06805.jpg', 'Colourful Eyes Corner Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06805.jpg" alt="Colourful Eyes Corner Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Colourful Eyes Corner Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06808.jpg', 'Corner Terrace Facade', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06808.jpg" alt="Corner Terrace Facade" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Corner Terrace Facade</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06812.jpg', 'Keith Haring-Style Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06812.jpg" alt="Keith Haring-Style Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Keith Haring-Style Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06821.jpg', 'Portrait and Wildstyle Wall', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06821.jpg" alt="Portrait and Wildstyle Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Portrait and Wildstyle Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06822.jpg', 'Pink Owl Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06822.jpg" alt="Pink Owl Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Pink Owl Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06823.jpg', 'Pop Art Roller Shutter', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06823.jpg" alt="Pop Art Roller Shutter" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Pop Art Roller Shutter</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06824.jpg', 'Monochrome Face and Yellow Character', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06824.jpg" alt="Monochrome Face and Yellow Character" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Monochrome Face and Yellow Character</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC06841.jpg', 'Fist and Waves Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC06841.jpg" alt="Fist and Waves Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Fist and Waves Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07134.jpg', 'Blue and Red Portrait Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07134.jpg" alt="Blue and Red Portrait Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Blue and Red Portrait Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07138.jpg', 'Tagged Brick Corner', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07138.jpg" alt="Tagged Brick Corner" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Tagged Brick Corner</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07139.jpg', 'The Living Room Doorway', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07139.jpg" alt="The Living Room Doorway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>The Living Room Doorway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07142.jpg', 'Assange Graffiti Wall', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07142.jpg" alt="Assange Graffiti Wall" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Assange Graffiti Wall</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07143.jpg', 'Layered Graffiti Laneway Corner', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07143.jpg" alt="Layered Graffiti Laneway Corner" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Layered Graffiti Laneway Corner</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07147.jpg', 'Graffiti Wall and Wheelie Bins', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07147.jpg" alt="Graffiti Wall and Wheelie Bins" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Graffiti Wall and Wheelie Bins</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07150.jpg', 'Narrow Street Art Laneway', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07150.jpg" alt="Narrow Street Art Laneway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Narrow Street Art Laneway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07151.jpg', 'Corner of the Painted Laneway', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07151.jpg" alt="Corner of the Painted Laneway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Corner of the Painted Laneway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07152.jpg', 'Pink-Haired Portrait Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07152.jpg" alt="Pink-Haired Portrait Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Pink-Haired Portrait Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07153.jpg', 'Skull Character Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07153.jpg" alt="Skull Character Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Skull Character Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07154.jpg', 'Poster-Covered Laneway', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07154.jpg" alt="Poster-Covered Laneway" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Poster-Covered Laneway</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07159.jpg', 'AC/DC Lane Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07159.jpg" alt="AC/DC Lane Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>AC/DC Lane Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07161.jpg', 'Demon Mask Mural Behind Bins', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07161.jpg" alt="Demon Mask Mural Behind Bins" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Demon Mask Mural Behind Bins</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07162.jpg', 'Banana and Lips Window Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07162.jpg" alt="Banana and Lips Window Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Banana and Lips Window Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07164.jpg', 'Red Benches and Demon Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07164.jpg" alt="Red Benches and Demon Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Red Benches and Demon Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07167.jpg', 'Lightning Bolt and Portrait Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07167.jpg" alt="Lightning Bolt and Portrait Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Lightning Bolt and Portrait Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07169.jpg', 'AC/DC Lane Rock Portrait', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07169.jpg" alt="AC/DC Lane Rock Portrait" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>AC/DC Lane Rock Portrait</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07172.jpg', 'Wall Sculpture and Cherries', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07172.jpg" alt="Wall Sculpture and Cherries" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Wall Sculpture and Cherries</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+      <article class="photo-card" onclick="openLightbox('../../../images/travel/australia/melbourne/street-art/DSC07173.jpg', 'Cherries and Lips Brick Mural', 'Melbourne · Street Art')">
+        <div class="img-wrapper">
+          <img src="../../../images/travel/australia/melbourne/street-art/DSC07173.jpg" alt="Cherries and Lips Brick Mural" loading="lazy" />
+        </div>
+        <div class="photo-meta">
+          <div>
+            <h3>Cherries and Lips Brick Mural</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Melbourne · Street Art</p>
+          </div>
+          <span class="photo-gear">View Full</span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <button class="lightbox-prev" onclick="changeLightboxImage(-1, event)" aria-label="Previous photo">&#10094;</button>
+    <button class="lightbox-next" onclick="changeLightboxImage(1, event)" aria-label="Next photo">&#10095;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Full preview" />
+      <div class="lightbox-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxSub"></p>
+        <div id="lightboxCounter" class="lightbox-counter"></div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+  </footer>
+
+    <script>
+    let currentGalleryItems = [];
+    let currentImageIndex = 0;
+
+    function initGalleryItems() {
+      currentGalleryItems = [];
+      const cards = document.querySelectorAll('.gallery-grid .photo-card');
+      cards.forEach((card, idx) => {
+        const img = card.querySelector('img');
+        if (!img) return;
+        const src = card.getAttribute('data-full') || img.getAttribute('src') || '';
+        const titleEl = card.querySelector('.photo-meta h3');
+        const subEl = card.querySelector('.photo-meta p') || card.querySelector('.photo-meta .photo-gear') || card.querySelector('.photo-meta span');
+        const title = titleEl ? titleEl.textContent.strip ? titleEl.textContent.strip() : titleEl.textContent.trim() : '';
+        const sub = subEl ? subEl.textContent.trim() : '';
+
+        currentGalleryItems.push({ src, title, sub });
+
+        card.setAttribute('data-index', idx);
+        card.addEventListener('click', (e) => {
+          e.preventDefault();
+          openLightboxIndex(idx);
+        });
+      });
+    }
+
+    function openLightboxIndex(idx) {
+      if (!currentGalleryItems.length) initGalleryItems();
+      if (!currentGalleryItems.length) return;
+
+      if (idx < 0) idx = currentGalleryItems.length - 1;
+      if (idx >= currentGalleryItems.length) idx = 0;
+
+      currentImageIndex = idx;
+      const item = currentGalleryItems[currentImageIndex];
+
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxSub = document.getElementById('lightboxSub');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+
+      if (lightboxImg) lightboxImg.src = item.src;
+      if (lightboxTitle) lightboxTitle.textContent = item.title;
+      if (lightboxSub) lightboxSub.textContent = item.sub;
+      if (lightboxCounter) lightboxCounter.textContent = `${currentImageIndex + 1} / ${currentGalleryItems.length}`;
+
+      if (lightbox) {
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function changeLightboxImage(direction, e) {
+      if (e) e.stopPropagation();
+      openLightboxIndex(currentImageIndex + direction);
+    }
+
+    // Retain compatibility with existing onclick attributes
+    function openLightbox(src, title, sub) {
+      if (!currentGalleryItems.length) initGalleryItems();
+      const cleanTarget = src.split('?')[0].split('/').pop();
+      const matchIdx = currentGalleryItems.findIndex(item => item.src.split('?')[0].split('/').pop() === cleanTarget);
+      if (matchIdx !== -1) {
+        openLightboxIndex(matchIdx);
+      } else {
+        openLightboxIndex(0);
+      }
+    }
+
+    function closeLightbox(e) {
+      if (!e || e.target === document.getElementById('lightbox') || (e.target && e.target.classList.contains('lightbox-close'))) {
+        const lightbox = document.getElementById('lightbox');
+        if (lightbox) lightbox.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // Keyboard controls: Left/Right arrows and Escape
+    document.addEventListener('keydown', (e) => {
+      const lightbox = document.getElementById('lightbox');
+      if (!lightbox || !lightbox.classList.contains('active')) return;
+
+      if (e.key === 'ArrowLeft') {
+        changeLightboxImage(-1);
+      } else if (e.key === 'ArrowRight') {
+        changeLightboxImage(1);
+      } else if (e.key === 'Escape') {
+        closeLightbox();
+      }
+    });
+
+    // Touch swipe support for mobile/tablets
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    document.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    document.addEventListener('touchend', (e) => {
+      const lightbox = document.getElementById('lightbox');
+      if (!lightbox || !lightbox.classList.contains('active')) return;
+      touchEndX = e.changedTouches[0].screenX;
+      if (touchEndX < touchStartX - 50) {
+        changeLightboxImage(1); // Swipe left -> Next
+      }
+      if (touchEndX > touchStartX + 50) {
+        changeLightboxImage(-1); // Swipe right -> Previous
+      }
+    }, { passive: true });
+
+    document.addEventListener('DOMContentLoaded', initGalleryItems);
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      initGalleryItems();
+    }
+  </script>
+</body>
+</html>
