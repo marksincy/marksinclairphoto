@@ -22,7 +22,7 @@
     .gallery-container { padding-top: 2.5rem; }
     .showcase-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 1.75rem;
     }
     .portfolio-tile {
@@ -99,6 +99,9 @@
     .portfolio-tile:hover .tile-action {
       gap: 0.7rem;
       color: var(--accent);
+    }
+    @media (max-width: 768px) {
+      .showcase-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
