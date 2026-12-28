@@ -82,8 +82,12 @@ def get_nav(rel_root):
       <a href="{rel_root}index.html" class="logo">mark sinclair<span>.</span>photo</a>
       <nav>
         <ul>
-          <li><a href="{rel_root}photo-blog/index.html">Photo Blog</a></li>
-          <li><a href="{rel_root}my-coast-blog/index.html">My Coast Blog</a></li>
+          <li>
+            <a href="{rel_root}photo-blog/index.html">Photo Blog ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="{rel_root}my-coast-blog/index.html">My Coast</a></li>
+            </ul>
+          </li>
           <li>
             <a href="{rel_root}galleries/central-coast/index.html">Central Coast ▾</a>
             <ul class="dropdown-menu">
