@@ -485,56 +485,6 @@
       "subtitle": "Urban"
     }
   ],
-  "galleries/urban/paris.html": [
-    {
-      "src": "../../images/urban/paris/DSC04176.jpg",
-      "filename": "DSC04176.jpg",
-      "title": "Paris #1",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04211.jpg",
-      "filename": "DSC04211.jpg",
-      "title": "Paris #2",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04272.jpg",
-      "filename": "DSC04272.jpg",
-      "title": "Paris #3",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04323.jpg",
-      "filename": "DSC04323.jpg",
-      "title": "Paris #4",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04371.jpg",
-      "filename": "DSC04371.jpg",
-      "title": "Paris #5",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04559.jpg",
-      "filename": "DSC04559.jpg",
-      "title": "Paris #6",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04572.jpg",
-      "filename": "DSC04572.jpg",
-      "title": "Paris #7",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/paris/DSC04608.jpg",
-      "filename": "DSC04608.jpg",
-      "title": "Paris #8",
-      "subtitle": "Urban"
-    }
-  ],
   "galleries/urban/london.html": [
     {
       "src": "../../images/urban/london/DSC03686.jpg",
@@ -1711,242 +1661,290 @@
     {
       "src": "../../images/travel/france/DSC04053.jpg",
       "filename": "DSC04053.jpg",
-      "title": "France #1",
-      "subtitle": "Travel"
+      "title": "Eiffel Tower Over the Rooftops",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04073.jpg",
       "filename": "DSC04073.jpg",
-      "title": "France #2",
-      "subtitle": "Travel"
+      "title": "Centre Pompidou",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04091.jpg",
       "filename": "DSC04091.jpg",
-      "title": "France #3",
-      "subtitle": "Travel"
+      "title": "Archives Nationales Courtyard",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04093.jpg",
       "filename": "DSC04093.jpg",
-      "title": "France #4",
-      "subtitle": "Travel"
+      "title": "Hôtel de Soubise Colonnade",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04102.jpg",
       "filename": "DSC04102.jpg",
-      "title": "France #5",
-      "subtitle": "Travel"
+      "title": "Cour d’Honneur, Archives Nationales",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04121.jpg",
       "filename": "DSC04121.jpg",
-      "title": "France #6",
-      "subtitle": "Travel"
+      "title": "Vintage Vogue Exhibition",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04149.jpg",
       "filename": "DSC04149.jpg",
-      "title": "France #7",
-      "subtitle": "Travel"
+      "title": "Musée Picasso, Yellow & Blue Stripes",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04168.jpg",
       "filename": "DSC04168.jpg",
-      "title": "France #8",
-      "subtitle": "Travel"
+      "title": "Picasso Posters & Prints",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04176.jpg",
+      "filename": "DSC04176.jpg",
+      "title": "Microcar & Audi, Le Marais",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04211.jpg",
+      "filename": "DSC04211.jpg",
+      "title": "La Favorite Saint-Paul",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04237.jpg",
       "filename": "DSC04237.jpg",
-      "title": "France #9",
-      "subtitle": "Travel"
+      "title": "Love Locks, Montmartre",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04241.jpg",
       "filename": "DSC04241.jpg",
-      "title": "France #10",
-      "subtitle": "Travel"
+      "title": "Paris View from Montmartre",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04244.jpg",
       "filename": "DSC04244.jpg",
-      "title": "France #11",
-      "subtitle": "Travel"
+      "title": "Sacré-Cœur Basilica",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04246.jpg",
       "filename": "DSC04246.jpg",
-      "title": "France #12",
-      "subtitle": "Travel"
+      "title": "Sacré-Cœur Steps",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04254.jpg",
       "filename": "DSC04254.jpg",
-      "title": "France #13",
-      "subtitle": "Travel"
+      "title": "Sacré-Cœur Side Facade",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04272.jpg",
+      "filename": "DSC04272.jpg",
+      "title": "La Bohème Artists, Place du Tertre",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04323.jpg",
+      "filename": "DSC04323.jpg",
+      "title": "Accordionist & Cat, Montmartre",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04371.jpg",
+      "filename": "DSC04371.jpg",
+      "title": "La Foresta Pizzeria, Montmartre",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04382.jpg",
       "filename": "DSC04382.jpg",
-      "title": "France #14",
-      "subtitle": "Travel"
+      "title": "Arc de Triomphe & Tricolour",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04395.jpg",
       "filename": "DSC04395.jpg",
-      "title": "France #15",
-      "subtitle": "Travel"
+      "title": "Cyclist at Arc de Triomphe",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04404.jpg",
       "filename": "DSC04404.jpg",
-      "title": "France #16",
-      "subtitle": "Travel"
+      "title": "Place Charles de Gaulle Traffic",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04412.jpg",
       "filename": "DSC04412.jpg",
-      "title": "France #17",
-      "subtitle": "Travel"
+      "title": "La Marseillaise Relief, Arc de Triomphe",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04423.jpg",
       "filename": "DSC04423.jpg",
-      "title": "France #18",
-      "subtitle": "Travel"
+      "title": "Avenue de la Grande Armée & La Défense",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04440.jpg",
       "filename": "DSC04440.jpg",
-      "title": "France #19",
-      "subtitle": "Travel"
+      "title": "Arc de Triomphe Coffered Vault",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04505.jpg",
       "filename": "DSC04505.jpg",
-      "title": "France #20",
-      "subtitle": "Travel"
+      "title": "Louvre Pyramid & Courtyard",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04517.jpg",
       "filename": "DSC04517.jpg",
-      "title": "France #21",
-      "subtitle": "Travel"
+      "title": "Tuileries Fountain & Eiffel Tower",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04529.jpg",
       "filename": "DSC04529.jpg",
-      "title": "France #22",
-      "subtitle": "Travel"
+      "title": "Fête des Tuileries",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04530.jpg",
       "filename": "DSC04530.jpg",
-      "title": "France #23",
-      "subtitle": "Travel"
+      "title": "Pavillon de Marsan, Louvre",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04555.jpg",
       "filename": "DSC04555.jpg",
-      "title": "France #24",
-      "subtitle": "Travel"
+      "title": "Joan of Arc Statue & Rollerbladers",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04559.jpg",
+      "filename": "DSC04559.jpg",
+      "title": "Paris Roller Group, Rue de Rivoli",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04565.jpg",
       "filename": "DSC04565.jpg",
-      "title": "France #25",
-      "subtitle": "Travel"
+      "title": "Louvre Wing from Tuileries",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04572.jpg",
+      "filename": "DSC04572.jpg",
+      "title": "Musée d’Orsay & Cargo Bike",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04592.jpg",
       "filename": "DSC04592.jpg",
-      "title": "France #26",
-      "subtitle": "Travel"
+      "title": "Seine Houseboats, Jean Bart & Arbois",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04597.jpg",
       "filename": "DSC04597.jpg",
-      "title": "France #27",
-      "subtitle": "Travel"
+      "title": "Pavillon de Flore, Louvre",
+      "subtitle": "Paris"
+    },
+    {
+      "src": "../../images/travel/france/paris/DSC04608.jpg",
+      "filename": "DSC04608.jpg",
+      "title": "Riverside DJ & Skaters, Seine",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04614.jpg",
       "filename": "DSC04614.jpg",
-      "title": "France #28",
-      "subtitle": "Travel"
+      "title": "Grand Palais & Pont des Invalides",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04652.jpg",
       "filename": "DSC04652.jpg",
-      "title": "France #29",
-      "subtitle": "Travel"
+      "title": "Eiffel Tower Through the Trees",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04682.jpg",
       "filename": "DSC04682.jpg",
-      "title": "France #30",
-      "subtitle": "Travel"
+      "title": "Looking Up at the Eiffel Tower",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04689.jpg",
       "filename": "DSC04689.jpg",
-      "title": "France #31",
-      "subtitle": "Travel"
+      "title": "Trocadéro & La Défense",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04695.jpg",
       "filename": "DSC04695.jpg",
-      "title": "France #32",
-      "subtitle": "Travel"
+      "title": "Champ de Mars & École Militaire",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04696.jpg",
       "filename": "DSC04696.jpg",
-      "title": "France #33",
-      "subtitle": "Travel"
+      "title": "Les Invalides from Above",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04702.jpg",
       "filename": "DSC04702.jpg",
-      "title": "France #34",
-      "subtitle": "Travel"
+      "title": "Paris en Scène on the Seine",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04709.jpg",
       "filename": "DSC04709.jpg",
-      "title": "France #35",
-      "subtitle": "Travel"
+      "title": "Palais de Chaillot & Trocadéro",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04712.jpg",
       "filename": "DSC04712.jpg",
-      "title": "France #36",
-      "subtitle": "Travel"
+      "title": "Haussmann Rooftops, 16th Arrondissement",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04717.jpg",
       "filename": "DSC04717.jpg",
-      "title": "France #37",
-      "subtitle": "Travel"
+      "title": "Saint-Pierre-de-Chaillot from Above",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04720.jpg",
       "filename": "DSC04720.jpg",
-      "title": "France #38",
-      "subtitle": "Travel"
+      "title": "Arc de Triomphe from Eiffel Tower",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04733.jpg",
       "filename": "DSC04733.jpg",
-      "title": "France #39",
-      "subtitle": "Travel"
+      "title": "Champ de Mars Axis",
+      "subtitle": "Paris"
     },
     {
       "src": "../../images/travel/france/DSC04746-Edit.jpg",
       "filename": "DSC04746-Edit.jpg",
-      "title": "France #40",
-      "subtitle": "Travel"
+      "title": "Eiffel Tower at Night",
+      "subtitle": "Paris"
     }
   ],
   "galleries/travel/fiji.html": [
