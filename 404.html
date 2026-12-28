@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Mark Sinclair Photography</title>
+  <meta name="description" content="The page you’re looking for has moved or no longer exists." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .not-found {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 6rem 2rem 8rem;
+      text-align: center;
+    }
+    .not-found .code {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .not-found h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+    .not-found p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      font-weight: 300;
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+    }
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .quick-links a {
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background-color: var(--card-bg);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+    .quick-links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .quick-links a.primary {
+      background-color: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+      font-weight: 500;
+    }
+    .quick-links a.primary:hover {
+      background-color: #e0b285;
+      color: var(--bg);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="/index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <nav>
+        <ul>
+          <li><a href="/photo-blog/index.html">Photo Blog</a></li>
+          <li><a href="/my-coast-blog/index.html">My Coast Blog</a></li>
+          <li><a href="/galleries/central-coast/index.html">Central Coast</a></li>
+          <li><a href="/galleries/travel/index.html">Travel</a></li>
+          <li><a href="/galleries/events/index.html">Events</a></li>
+          <li><a href="/about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="not-found">
+    <span class="code">404</span>
+    <h1>This frame wasn’t found.</h1>
+    <p>The page may have moved during a recent site reorganisation. Jump straight back into the portfolio below.</p>
+    <div class="quick-links">
+      <a href="/index.html" class="primary">Back to Home</a>
+      <a href="/galleries/central-coast/index.html">Central Coast</a>
+      <a href="/galleries/travel/index.html">Travel</a>
+      <a href="/galleries/events/index.html">Events</a>
+      <a href="/photo-blog/index.html">Photo Blog</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+  </footer>
+
+</body>
+</html>
