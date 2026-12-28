@@ -143,6 +143,24 @@
       "filename": "tascottsunset20211219.jpg",
       "title": "Tascott #6",
       "subtitle": "Central Coast"
+    },
+    {
+      "src": "../../images/central-coast/tascott/DSC08290.jpg",
+      "filename": "DSC08290.jpg",
+      "title": "Sunlit Clivia Blooms",
+      "subtitle": "Tascott"
+    },
+    {
+      "src": "../../images/central-coast/tascott/DSCF0023.jpg",
+      "filename": "DSCF0023.jpg",
+      "title": "Frangipani in the Garden",
+      "subtitle": "Tascott"
+    },
+    {
+      "src": "../../images/central-coast/tascott/FlowersSinclair.jpg",
+      "filename": "FlowersSinclair.jpg",
+      "title": "Orange Clivia Cluster",
+      "subtitle": "Tascott"
     }
   ],
   "galleries/central-coast/copacabana.html": [
@@ -543,6 +561,12 @@
       "filename": "DSC08367.jpg",
       "title": "Mt Wondabyne #15",
       "subtitle": "Central Coast"
+    },
+    {
+      "src": "../../images/central-coast/mt-wondabyne/DSC04797_artSinclair.jpg",
+      "filename": "DSC04797_artSinclair.jpg",
+      "title": "Wild Waratah",
+      "subtitle": "Mt Wondabyne"
     }
   ],
   "galleries/central-coast/koolewong.html": [
@@ -809,32 +833,6 @@
       "filename": "DSC03211.jpg",
       "title": "Brickman Lego #13",
       "subtitle": "Events"
-    }
-  ],
-  "galleries/natural-world/flowers.html": [
-    {
-      "src": "../../images/natural-world/flowers/DSC04797_artSinclair.jpg",
-      "filename": "DSC04797_artSinclair.jpg",
-      "title": "Wild Waratah",
-      "subtitle": "The emblem of NSW"
-    },
-    {
-      "src": "../../images/natural-world/flowers/DSC08290.jpg",
-      "filename": "DSC08290.jpg",
-      "title": "Poolside Flowers",
-      "subtitle": "At Home"
-    },
-    {
-      "src": "../../images/natural-world/flowers/DSCF0023.jpg",
-      "filename": "DSCF0023.jpg",
-      "title": "Poolside Flowers",
-      "subtitle": "At Home"
-    },
-    {
-      "src": "../../images/natural-world/flowers/FlowersSinclair.jpg",
-      "filename": "FlowersSinclair.jpg",
-      "title": "Poolside Flowers",
-      "subtitle": "At Home"
     }
   ],
   "galleries/travel/france.html": [
