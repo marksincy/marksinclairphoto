@@ -55,92 +55,6 @@
       "subtitle": "Portfolio"
     }
   ],
-  "galleries/urban/london.html": [
-    {
-      "src": "../../images/urban/london/DSC03686.jpg",
-      "filename": "DSC03686.jpg",
-      "title": "London #1",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03698.jpg",
-      "filename": "DSC03698.jpg",
-      "title": "London #2",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03729.jpg",
-      "filename": "DSC03729.jpg",
-      "title": "London #3",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03759.jpg",
-      "filename": "DSC03759.jpg",
-      "title": "London #4",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03776.jpg",
-      "filename": "DSC03776.jpg",
-      "title": "London #5",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03779.jpg",
-      "filename": "DSC03779.jpg",
-      "title": "London #6",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03792.jpg",
-      "filename": "DSC03792.jpg",
-      "title": "London #7",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03864.jpg",
-      "filename": "DSC03864.jpg",
-      "title": "London #8",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03865.jpg",
-      "filename": "DSC03865.jpg",
-      "title": "London #9",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03866.jpg",
-      "filename": "DSC03866.jpg",
-      "title": "London #10",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03879.jpg",
-      "filename": "DSC03879.jpg",
-      "title": "London #11",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03883.jpg",
-      "filename": "DSC03883.jpg",
-      "title": "London #12",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03889.jpg",
-      "filename": "DSC03889.jpg",
-      "title": "London #13",
-      "subtitle": "Urban"
-    },
-    {
-      "src": "../../images/urban/london/DSC03893.jpg",
-      "filename": "DSC03893.jpg",
-      "title": "London #14",
-      "subtitle": "Urban"
-    }
-  ],
   "galleries/central-coast/chittaway-bay.html": [
     {
       "src": "../../images/central-coast/chittaway-bay/DSC04944Sinclair.jpg",
@@ -1573,98 +1487,6 @@
       "subtitle": "Singapore"
     }
   ],
-  "galleries/travel/england.html": [
-    {
-      "src": "../../images/travel/england/DSC05629.jpg",
-      "filename": "DSC05629.jpg",
-      "title": "Warwick Castle",
-      "subtitle": "Warwickshire"
-    },
-    {
-      "src": "../../images/travel/england/DSC05723.jpg",
-      "filename": "DSC05723.jpg",
-      "title": "Warwick Castle",
-      "subtitle": "Warwickshire"
-    },
-    {
-      "src": "../../images/travel/england/DSC05726.jpg",
-      "filename": "DSC05726.jpg",
-      "title": "Warwick Castle",
-      "subtitle": "Warwickshire"
-    },
-    {
-      "src": "../../images/travel/england/DSC05842.jpg",
-      "filename": "DSC05842.jpg",
-      "title": "Bakewell",
-      "subtitle": "Derbyshire"
-    },
-    {
-      "src": "../../images/travel/england/DSC05857.jpg",
-      "filename": "DSC05857.jpg",
-      "title": "Bakewell",
-      "subtitle": "Derbyshire"
-    },
-    {
-      "src": "../../images/travel/england/DSC05887.jpg",
-      "filename": "DSC05887.jpg",
-      "title": "Lowther",
-      "subtitle": "Cumbria"
-    },
-    {
-      "src": "../../images/travel/england/DSC05915.jpg",
-      "filename": "DSC05915.jpg",
-      "title": "Lowther",
-      "subtitle": "Cumbria"
-    },
-    {
-      "src": "../../images/travel/england/DSC05985.jpg",
-      "filename": "DSC05985.jpg",
-      "title": "Aira Force",
-      "subtitle": "Cumbria"
-    },
-    {
-      "src": "../../images/travel/england/DSC06044.jpg",
-      "filename": "DSC06044.jpg",
-      "title": "Glencoyne Bay",
-      "subtitle": "Cumbria"
-    },
-    {
-      "src": "../../images/travel/england/DSC06067.jpg",
-      "filename": "DSC06067.jpg",
-      "title": "Lake Ullswater",
-      "subtitle": "Cumbria"
-    },
-    {
-      "src": "../../images/travel/england/DSC06084.jpg",
-      "filename": "DSC06084.jpg",
-      "title": "Pooley Bridge",
-      "subtitle": "Cumbria"
-    },
-    {
-      "src": "../../images/travel/england/DSC06179.jpg",
-      "filename": "DSC06179.jpg",
-      "title": "Sheringham",
-      "subtitle": "Norfolk"
-    },
-    {
-      "src": "../../images/travel/england/DSC06211.jpg",
-      "filename": "DSC06211.jpg",
-      "title": "Sheringham",
-      "subtitle": "Norfolk"
-    },
-    {
-      "src": "../../images/travel/england/DSC06217.jpg",
-      "filename": "DSC06217.jpg",
-      "title": "Sheringham",
-      "subtitle": "Norfolk"
-    },
-    {
-      "src": "../../images/travel/england/DSC06239.jpg",
-      "filename": "DSC06239.jpg",
-      "title": "Kelling Heath",
-      "subtitle": "Norfolk"
-    }
-  ],
   "galleries/travel/italy/venice.html": [
     {
       "src": "../../../images/travel/italy/venice/DSC04782-Edit.jpg",
@@ -2943,6 +2765,190 @@
       "filename": "DSCF1634.jpg",
       "title": "Illuminated Towers at Blue Hour",
       "subtitle": "Sydney"
+    }
+  ],
+  "galleries/travel/england/london.html": [
+    {
+      "src": "../../../images/travel/england/london/DSC03686.jpg",
+      "filename": "DSC03686.jpg",
+      "title": "Tower of London",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03698.jpg",
+      "filename": "DSC03698.jpg",
+      "title": "The Shard from the Tower of London",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03729.jpg",
+      "filename": "DSC03729.jpg",
+      "title": "Tower Bridge",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03759.jpg",
+      "filename": "DSC03759.jpg",
+      "title": "London Eye Across the Thames",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03776.jpg",
+      "filename": "DSC03776.jpg",
+      "title": "Embankment and the London Eye",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03779.jpg",
+      "filename": "DSC03779.jpg",
+      "title": "Beneath the London Eye",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03792.jpg",
+      "filename": "DSC03792.jpg",
+      "title": "Sketching on the South Bank",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03864.jpg",
+      "filename": "DSC03864.jpg",
+      "title": "Covent Garden Colonnade",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03865.jpg",
+      "filename": "DSC03865.jpg",
+      "title": "Street Puppeteer at Covent Garden",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03866.jpg",
+      "filename": "DSC03866.jpg",
+      "title": "Dining Inside Covent Garden Market",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03879.jpg",
+      "filename": "DSC03879.jpg",
+      "title": "Vintage Sign Stall at Covent Garden",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03883.jpg",
+      "filename": "DSC03883.jpg",
+      "title": "Deckchairs at Covent Garden",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03889.jpg",
+      "filename": "DSC03889.jpg",
+      "title": "Red Phone Box Under the Arches",
+      "subtitle": "London"
+    },
+    {
+      "src": "../../../images/travel/england/london/DSC03893.jpg",
+      "filename": "DSC03893.jpg",
+      "title": "Busy Street by Covent Garden",
+      "subtitle": "London"
+    }
+  ],
+  "galleries/travel/england/cumbria.html": [
+    {
+      "src": "../../../images/travel/england/cumbria/DSC05915.jpg",
+      "filename": "DSC05915.jpg",
+      "title": "Rolling Hills at Lowther",
+      "subtitle": "Cumbria"
+    },
+    {
+      "src": "../../../images/travel/england/cumbria/DSC05985.jpg",
+      "filename": "DSC05985.jpg",
+      "title": "Aira Force Stream",
+      "subtitle": "Cumbria"
+    },
+    {
+      "src": "../../../images/travel/england/cumbria/DSC06044.jpg",
+      "filename": "DSC06044.jpg",
+      "title": "Glencoyne Bay Valley",
+      "subtitle": "Cumbria"
+    },
+    {
+      "src": "../../../images/travel/england/cumbria/DSC06067.jpg",
+      "filename": "DSC06067.jpg",
+      "title": "Across Lake Ullswater",
+      "subtitle": "Cumbria"
+    },
+    {
+      "src": "../../../images/travel/england/cumbria/DSC06084.jpg",
+      "filename": "DSC06084.jpg",
+      "title": "Lakeside Boathouse at Pooley Bridge",
+      "subtitle": "Cumbria"
+    }
+  ],
+  "galleries/travel/england/norfolk.html": [
+    {
+      "src": "../../../images/travel/england/norfolk/DSC06179.jpg",
+      "filename": "DSC06179.jpg",
+      "title": "Beach Huts at Sheringham",
+      "subtitle": "Norfolk"
+    },
+    {
+      "src": "../../../images/travel/england/norfolk/DSC06211.jpg",
+      "filename": "DSC06211.jpg",
+      "title": "Kitesurfer Off Sheringham",
+      "subtitle": "Norfolk"
+    },
+    {
+      "src": "../../../images/travel/england/norfolk/DSC06217.jpg",
+      "filename": "DSC06217.jpg",
+      "title": "Steam Train at Sheringham Station",
+      "subtitle": "Norfolk"
+    },
+    {
+      "src": "../../../images/travel/england/norfolk/DSC06239.jpg",
+      "filename": "DSC06239.jpg",
+      "title": "Sunset Over Kelling Heath",
+      "subtitle": "Norfolk"
+    }
+  ],
+  "galleries/travel/england/peak-district.html": [
+    {
+      "src": "../../../images/travel/england/peak_district/DSC05842.jpg",
+      "filename": "DSC05842.jpg",
+      "title": "Stone Bridge at Bakewell",
+      "subtitle": "Peak District"
+    },
+    {
+      "src": "../../../images/travel/england/peak_district/DSC05857.jpg",
+      "filename": "DSC05857.jpg",
+      "title": "River Wye at Bakewell",
+      "subtitle": "Peak District"
+    },
+    {
+      "src": "../../../images/travel/england/peak_district/DSC05887.jpg",
+      "filename": "DSC05887.jpg",
+      "title": "Misty Moorland Above the Valley",
+      "subtitle": "Peak District"
+    }
+  ],
+  "galleries/travel/england/warwick.html": [
+    {
+      "src": "../../../images/travel/england/warwick/DSC05629.jpg",
+      "filename": "DSC05629.jpg",
+      "title": "Warwick Castle Keep",
+      "subtitle": "Warwickshire"
+    },
+    {
+      "src": "../../../images/travel/england/warwick/DSC05723.jpg",
+      "filename": "DSC05723.jpg",
+      "title": "Warwick Castle Gatehouse Ruin",
+      "subtitle": "Warwickshire"
+    },
+    {
+      "src": "../../../images/travel/england/warwick/DSC05726.jpg",
+      "filename": "DSC05726.jpg",
+      "title": "Warwick Castle Courtyard Facade",
+      "subtitle": "Warwickshire"
     }
   ]
 }
