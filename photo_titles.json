@@ -581,6 +581,12 @@
       "filename": "koolewongrainbow_20211219.jpg",
       "title": "Koolewong #6",
       "subtitle": "Central Coast"
+    },
+    {
+      "src": "../../images/central-coast/koolewong/DSC08379.jpg",
+      "filename": "DSC08379.jpg",
+      "title": "Rising Moon",
+      "subtitle": "Koolewong"
     }
   ],
   "galleries/sport/central-coast-mariners.html": [
@@ -803,32 +809,6 @@
       "filename": "DSC03211.jpg",
       "title": "Brickman Lego #13",
       "subtitle": "Events"
-    }
-  ],
-  "galleries/night/astro.html": [
-    {
-      "src": "../../images/night/astro/24mmAstro_36editSinclair.jpg",
-      "filename": "24mmAstro_36editSinclair.jpg",
-      "title": "Milky Way Core",
-      "subtitle": "Kariong,NSW"
-    },
-    {
-      "src": "../../images/night/astro/CathoAstroPortrait_CompleteSinclair.jpg",
-      "filename": "CathoAstroPortrait_CompleteSinclair.jpg",
-      "title": "Milky Way",
-      "subtitle": "Catherine Hill Bay,NSW"
-    },
-    {
-      "src": "../../images/night/astro/DSC08379.jpg",
-      "filename": "DSC08379.jpg",
-      "title": "Rising Moon",
-      "subtitle": "Koolewong,NSW"
-    },
-    {
-      "src": "../../images/night/astro/PuttyBeachAstroWeb.jpg",
-      "filename": "PuttyBeachAstroWeb.jpg",
-      "title": "Milky Way",
-      "subtitle": "Putty Beach,NSW"
     }
   ],
   "galleries/natural-world/flowers.html": [
@@ -3099,6 +3079,30 @@
       "filename": "DSCF8816 2.JPG",
       "title": "Sunlit Terraced Facade",
       "subtitle": "Gold Coast"
+    }
+  ],
+  "galleries/central-coast/catherine-hill-bay.html": [
+    {
+      "src": "../../images/central-coast/catherine-hill-bay/CathoAstroPortrait_CompleteSinclair.jpg",
+      "filename": "CathoAstroPortrait_CompleteSinclair.jpg",
+      "title": "Milky Way",
+      "subtitle": "Catherine Hill Bay"
+    }
+  ],
+  "galleries/central-coast/kariong.html": [
+    {
+      "src": "../../images/central-coast/kariong/24mmAstro_36editSinclair.jpg",
+      "filename": "24mmAstro_36editSinclair.jpg",
+      "title": "Milky Way Core",
+      "subtitle": "Kariong"
+    }
+  ],
+  "galleries/central-coast/putty-beach.html": [
+    {
+      "src": "../../images/central-coast/putty-beach/PuttyBeachAstroWeb.jpg",
+      "filename": "PuttyBeachAstroWeb.jpg",
+      "title": "Milky Way",
+      "subtitle": "Putty Beach"
     }
   ]
 }
