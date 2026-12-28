@@ -837,26 +837,6 @@
       "subtitle": "At Home"
     }
   ],
-  "galleries/natural-world/birds.html": [
-    {
-      "src": "../../images/natural-world/birds/DSC05708.jpg",
-      "filename": "DSC05708.jpg",
-      "title": "Falcon",
-      "subtitle": "Warwick Castle, England"
-    },
-    {
-      "src": "../../images/natural-world/birds/DSC05711.jpg",
-      "filename": "DSC05711.jpg",
-      "title": "Falcon",
-      "subtitle": "Warwick Castle, England"
-    },
-    {
-      "src": "../../images/natural-world/birds/DSC05914.jpeg",
-      "filename": "DSC05914.jpeg",
-      "title": "Seagulls",
-      "subtitle": "Barangaroo Boardwalk,Sydney"
-    }
-  ],
   "galleries/travel/france.html": [
     {
       "src": "../../images/travel/france/paris/DSC04053.jpg",
@@ -2413,6 +2393,12 @@
       "subtitle": "Sydney"
     },
     {
+      "src": "../../../images/travel/australia/sydney/DSC05914.jpeg",
+      "filename": "DSC05914.jpeg",
+      "title": "Silver Gulls at Barangaroo Boardwalk",
+      "subtitle": "Sydney"
+    },
+    {
       "src": "../../../images/travel/australia/sydney/DSC05926.jpg",
       "filename": "DSC05926.jpg",
       "title": "Crown Sydney Tower at Dusk",
@@ -2906,6 +2892,18 @@
       "src": "../../../images/travel/england/warwick/DSC05629.jpg",
       "filename": "DSC05629.jpg",
       "title": "Warwick Castle Keep",
+      "subtitle": "Warwickshire"
+    },
+    {
+      "src": "../../../images/travel/england/warwick/DSC05708.jpg",
+      "filename": "DSC05708.jpg",
+      "title": "Bald Eagle Diving at Warwick Castle",
+      "subtitle": "Warwickshire"
+    },
+    {
+      "src": "../../../images/travel/england/warwick/DSC05711.jpg",
+      "filename": "DSC05711.jpg",
+      "title": "Bald Eagle in Flight at Warwick Castle",
       "subtitle": "Warwickshire"
     },
     {
