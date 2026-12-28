@@ -805,38 +805,6 @@
       "subtitle": "Events"
     }
   ],
-  "galleries/night/urban.html": [
-    {
-      "src": "../../images/night/urban/DSC05964.jpeg",
-      "filename": "DSC05964.jpeg",
-      "title": "Steamboat",
-      "subtitle": "Darling Harbour,Sydney"
-    },
-    {
-      "src": "../../images/night/urban/DSC05975.jpeg",
-      "filename": "DSC05975.jpeg",
-      "title": "Darling Harbour",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../../images/night/urban/DSC05989.jpeg",
-      "filename": "DSC05989.jpeg",
-      "title": "Darling Harbour",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../../images/night/urban/DSC06035.jpeg",
-      "filename": "DSC06035.jpeg",
-      "title": "Town Hall",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../../images/night/urban/DSC06037.jpeg",
-      "filename": "DSC06037.jpeg",
-      "title": "Town Hall",
-      "subtitle": "Sydney"
-    }
-  ],
   "galleries/night/astro.html": [
     {
       "src": "../../images/night/astro/24mmAstro_36editSinclair.jpg",
@@ -2489,9 +2457,33 @@
       "subtitle": "Sydney"
     },
     {
+      "src": "../../../images/travel/australia/sydney/DSC05964.jpeg",
+      "filename": "DSC05964.jpeg",
+      "title": "Sydney Showboat at Darling Harbour",
+      "subtitle": "Sydney"
+    },
+    {
+      "src": "../../../images/travel/australia/sydney/DSC05975.jpeg",
+      "filename": "DSC05975.jpeg",
+      "title": "Neon-Lit Facade at Darling Harbour",
+      "subtitle": "Sydney"
+    },
+    {
+      "src": "../../../images/travel/australia/sydney/DSC05989.jpeg",
+      "filename": "DSC05989.jpeg",
+      "title": "Sofitel and Darling Harbour at Dusk",
+      "subtitle": "Sydney"
+    },
+    {
       "src": "../../../images/travel/australia/sydney/DSC06014.jpeg",
       "filename": "DSC06014.jpeg",
       "title": "Queen Victoria Building Escalators",
+      "subtitle": "Sydney"
+    },
+    {
+      "src": "../../../images/travel/australia/sydney/DSC06035.jpeg",
+      "filename": "DSC06035.jpeg",
+      "title": "Town Hall Clock Tower at Night",
       "subtitle": "Sydney"
     },
     {
