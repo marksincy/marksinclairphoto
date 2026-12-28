@@ -1,60 +1,4 @@
 {
-  "galleries/architecture.html": [
-    {
-      "src": "../images/architecture/DSC05906.jpg",
-      "filename": "DSC05906.jpg",
-      "title": "Crown Casino",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../images/architecture/DSC05926.jpg",
-      "filename": "DSC05926.jpg",
-      "title": "Crown Casino",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../images/architecture/DSC05952.jpg",
-      "filename": "DSC05952.jpg",
-      "title": "Barangaroo",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../images/architecture/DSC06037.jpg",
-      "filename": "DSC06037.jpg",
-      "title": "Town Hall",
-      "subtitle": "Sydney"
-    },
-    {
-      "src": "../images/architecture/DSC06720.jpg",
-      "filename": "DSC06720.jpg",
-      "title": "Architecture #5",
-      "subtitle": "Portfolio"
-    },
-    {
-      "src": "../images/architecture/DSC06734.jpg",
-      "filename": "DSC06734.jpg",
-      "title": "Architecture #6",
-      "subtitle": "Portfolio"
-    },
-    {
-      "src": "../images/architecture/DSC06744.jpg",
-      "filename": "DSC06744.jpg",
-      "title": "Architecture #7",
-      "subtitle": "Portfolio"
-    },
-    {
-      "src": "../images/architecture/DSC07178.jpg",
-      "filename": "DSC07178.jpg",
-      "title": "Architecture #8",
-      "subtitle": "Portfolio"
-    },
-    {
-      "src": "../images/architecture/DSC07188.jpg",
-      "filename": "DSC07188.jpg",
-      "title": "Architecture #9",
-      "subtitle": "Portfolio"
-    }
-  ],
   "galleries/central-coast/chittaway-bay.html": [
     {
       "src": "../../images/central-coast/chittaway-bay/DSC04944Sinclair.jpg",
@@ -2075,6 +2019,24 @@
       "subtitle": "Melbourne"
     },
     {
+      "src": "../../../images/travel/australia/melbourne/DSC06720.jpg",
+      "filename": "DSC06720.jpg",
+      "title": "Melbourne Skyline in Monochrome",
+      "subtitle": "Melbourne"
+    },
+    {
+      "src": "../../../images/travel/australia/melbourne/DSC06734.jpg",
+      "filename": "DSC06734.jpg",
+      "title": "City Towers Above the Bridge",
+      "subtitle": "Melbourne"
+    },
+    {
+      "src": "../../../images/travel/australia/melbourne/DSC06744.jpg",
+      "filename": "DSC06744.jpg",
+      "title": "Monochrome Skyscraper Profile",
+      "subtitle": "Melbourne"
+    },
+    {
       "src": "../../../images/travel/australia/melbourne/DSC06745.jpg",
       "filename": "DSC06745.jpg",
       "title": "Skateboarder by the Brick Wall",
@@ -2165,9 +2127,21 @@
       "subtitle": "Melbourne"
     },
     {
+      "src": "../../../images/travel/australia/melbourne/DSC07178.jpg",
+      "filename": "DSC07178.jpg",
+      "title": "Heritage Corner Building at Sunset",
+      "subtitle": "Melbourne"
+    },
+    {
       "src": "../../../images/travel/australia/melbourne/DSC07182.jpg",
       "filename": "DSC07182.jpg",
       "title": "Quiet Tram Stop in the CBD",
+      "subtitle": "Melbourne"
+    },
+    {
+      "src": "../../../images/travel/australia/melbourne/DSC07188.jpg",
+      "filename": "DSC07188.jpg",
+      "title": "Twin Brick Chimneys at Dusk",
       "subtitle": "Melbourne"
     },
     {
@@ -2473,6 +2447,12 @@
       "subtitle": "Sydney"
     },
     {
+      "src": "../../../images/travel/australia/sydney/DSC05906.jpg",
+      "filename": "DSC05906.jpg",
+      "title": "Crown Sydney at Golden Hour",
+      "subtitle": "Sydney"
+    },
+    {
       "src": "../../../images/travel/australia/sydney/DSC05907.jpeg",
       "filename": "DSC05907.jpeg",
       "title": "Wooden Pier at Sunset",
@@ -2482,6 +2462,12 @@
       "src": "../../../images/travel/australia/sydney/DSC05909.jpeg",
       "filename": "DSC05909.jpeg",
       "title": "Timber Wharf Along the Harbour",
+      "subtitle": "Sydney"
+    },
+    {
+      "src": "../../../images/travel/australia/sydney/DSC05926.jpg",
+      "filename": "DSC05926.jpg",
+      "title": "Crown Sydney Tower at Dusk",
       "subtitle": "Sydney"
     },
     {
@@ -2497,9 +2483,21 @@
       "subtitle": "Sydney"
     },
     {
+      "src": "../../../images/travel/australia/sydney/DSC05952.jpg",
+      "filename": "DSC05952.jpg",
+      "title": "Barangaroo Towers at Twilight",
+      "subtitle": "Sydney"
+    },
+    {
       "src": "../../../images/travel/australia/sydney/DSC06014.jpeg",
       "filename": "DSC06014.jpeg",
       "title": "Queen Victoria Building Escalators",
+      "subtitle": "Sydney"
+    },
+    {
+      "src": "../../../images/travel/australia/sydney/DSC06037.jpg",
+      "filename": "DSC06037.jpg",
+      "title": "Sydney Town Hall at Night",
       "subtitle": "Sydney"
     },
     {
