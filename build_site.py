@@ -230,7 +230,7 @@ def build_gallery_html(category_title, page_title, description, local_img_dir, r
   </div>
 
   <footer>
-    <p>&copy; 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+    <p>&copy; 2027 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
   </footer>
 
   <script>
@@ -400,7 +400,7 @@ def build_category_hub(cat_slug, cat_title, description, pages):
   </main>
 
   <footer>
-    <p>&copy; 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+    <p>&copy; 2027 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
   </footer>
 
 </body>

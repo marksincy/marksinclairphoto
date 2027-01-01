@@ -152,7 +152,7 @@ HTML_HEAD = """<!DOCTYPE html>
 
 HTML_FOOTER = """
   <footer>
-    <p>&copy; 2026 Mark Sinclair Photography. Central Coast Series.</p>
+    <p>&copy; 2027 Mark Sinclair Photography. Central Coast Series.</p>
   </footer>
 </body>
 </html>

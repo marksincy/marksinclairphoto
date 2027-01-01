@@ -122,7 +122,7 @@ def render_post_html(title, date_str, category_name, content_html, rel_depth="..
   </article>
 
   <footer>
-    <p>© 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+    <p>© 2027 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
   </footer>
 
 </body>
@@ -175,7 +175,7 @@ def render_blog_hub_html(blog_title, blog_subtitle, posts, rel_depth="../"):
   </main>
 
   <footer>
-    <p>© 2026 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
+    <p>© 2027 Mark Sinclair Photography. Hosted on GitHub Pages.</p>
   </footer>
 </body>
 </html>
