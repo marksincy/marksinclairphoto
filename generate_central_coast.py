@@ -139,7 +139,7 @@ HTML_HEAD = """<!DOCTYPE html>
 <body>
   <header>
     <div class="nav-container">
-      <a href="../../index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <a href="../../index.html" class="logo">mark sinclair photo</a>
       <nav>
         <ul>
           <li><a href="../../index.html">Portfolio</a></li>

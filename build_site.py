@@ -79,7 +79,7 @@ GALLERIES = {
 def get_nav(rel_root):
     return f"""  <header>
     <div class="nav-container">
-      <a href="{rel_root}index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <a href="{rel_root}index.html" class="logo">mark sinclair photo</a>
       <nav>
         <ul>
           <li>

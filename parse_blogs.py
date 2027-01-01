@@ -102,7 +102,7 @@ def render_post_html(title, date_str, category_name, content_html, rel_depth="..
 
   <header>
     <div class="nav-container">
-      <a href="{rel_depth}index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <a href="{rel_depth}index.html" class="logo">mark sinclair photo</a>
       <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.05em;">← Back to Hub</a>
     </div>
   </header>
@@ -158,7 +158,7 @@ def render_blog_hub_html(blog_title, blog_subtitle, posts, rel_depth="../"):
 
   <header>
     <div class="nav-container">
-      <a href="{rel_depth}index.html" class="logo">mark sinclair<span>.</span>photo</a>
+      <a href="{rel_depth}index.html" class="logo">mark sinclair photo</a>
       <a href="{rel_depth}index.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.85rem;">← Return Home</a>
     </div>
   </header>
